@@ -35,3 +35,11 @@ faster as your level rises every 6 rings.
 ## License
 
 MIT
+
+## Competition
+
+Entry for [Make the best flight game](https://make.fun/bounty/best-flight-game-20261219-1200) on make.fun.
+
+![make.fun](https://make.fun/badge/best-flight-game-20261219-1200.svg)
+![rank](https://make.fun/badge/best-flight-game-20261219-1200/a4087705/skythread-flight-game/rank.svg)
+![reward](https://make.fun/badge/best-flight-game-20261219-1200/a4087705/skythread-flight-game/reward.svg)
